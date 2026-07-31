@@ -1,6 +1,7 @@
 <?php
 // Programming Language: PHP
 // Description: A basic ATM Withdrawal System running on a XAMPP local server environment.
+// It initializes account balance, receives withdrawal requests via HTML form input, validates funds, and updates the balance.
 
 // Step 1: Account Initialization
 $account_balance = 500.00;
@@ -38,6 +39,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <title>ATM Withdrawal System</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 200px; background-color: #ffd7ff; }
+        .card { background: white; padding: 20px; border-radius: 8px; width: 350px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .success { color: green; font-weight: bold; }
+        .error { color: red; font-weight: bold; }
+        input[type="number"] { width: 100%; padding: 8px; margin: 10px 0; box-sizing: border-box; }
+        button { background: #e78cd0; color: white; border: none; padding: 10px; width: 100%; border-radius: 4px; cursor: pointer; }
+    </style>
 </head>
 <body>
 
